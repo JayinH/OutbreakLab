@@ -4,7 +4,7 @@
 
 ## 🎬 Demo Video
 
-[[Watch the Project Demonstration]([https://github.com/user-attachments/assets/4f881508-7394-489a-a97c-c3a8b9aed8aa])](https://github.com/user-attachments/assets/4f881508-7394-489a-a97c-c3a8b9aed8aa)
+https://github.com/user-attachments/assets/4f881508-7394-489a-a97c-c3a8b9aed8aa
 
 ## Project Description
 
