@@ -21,6 +21,7 @@ OutbreakLab is intended as an educational tool rather than a clinical or epidemi
 *Figure 1: Main simulation interface and experiment settings.*
 
 ![alt text](image-1.png)
+---
 ![alt text](image-2.png)
 
 *Figure 2: Disease transmission and population changes during an outbreak.*
