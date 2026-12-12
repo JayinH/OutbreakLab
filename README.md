@@ -4,7 +4,7 @@
 
 ## 🎬 Demo Video
 
-https://github.com/user-attachments/assets/93b56ae8-1d94-44cc-9beb-179a9785ddb5
+https://github.com/user-attachments/assets/4f881508-7394-489a-a97c-c3a8b9aed8aa
 
 ## Project Description
 
@@ -20,17 +20,16 @@ OutbreakLab is intended as an educational tool rather than a clinical or epidemi
 
 *Figure 1: Main simulation interface and experiment settings.*
 
-![alt text](image-1.png)
----
-![alt text](image-2.png)
+![Main simulation interface](image-1.png)
+![Experiment settings](image-2.png)
 
 *Figure 2: Disease transmission and population changes during an outbreak.*
 
-![alt text](image-3.png)
+![Outbreak in progress](image-3.png)
 
 *Figure 3: Recursive infection tracing.*
 
-![alt text](image-4.png)
+![Recursive infection tracing](image-4.png)
 
 ## Features
 
@@ -169,7 +168,7 @@ This approach applies concepts from recursive maze traversal covered in CISC-121
 | Dictionaries | Store experiment parameter specifications, new infections, and population statistics |
 | Sets | Track visited individuals and initially vaccinated individuals |
 | Tuples | Store individual coordinates and experiment parameter specifications |
-| Comprehensions | Efficiently construct lists, dictionaries, and sets |
+| Comprehensions | Construct lists, dictionaries, and sets |
 | Randomization | Generate populations, experiment settings, and disease outcomes |
 | Session State | Maintain simulation progress and playback settings |
 | Caching | Avoid unnecessary recalculation during playback |
@@ -191,7 +190,10 @@ OutbreakLab/
 ├── model.py
 ├── requirements.txt
 ├── README.md
-└── .gitignore
+├── image-1.png
+├── image-2.png
+├── image-3.png
+└── image-4.png
 ```
 
 | File | Purpose |
@@ -200,7 +202,7 @@ OutbreakLab/
 | `model.py` | Disease simulation, population generation, and algorithms |
 | `requirements.txt` | Required external Python libraries |
 | `README.md` | Project documentation and reflections |
-| `.gitignore` | Excludes unnecessary files from the repository |
+| `image-1.png` to `image-4.png` | Screenshots demonstrating the application's features |
 
 ## Installation and Running the Application
 
@@ -214,7 +216,7 @@ OutbreakLab/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/JayinH/OutbreakLab.git
 cd OutbreakLab
 ```
 
@@ -271,7 +273,7 @@ http://localhost:8501
 4. Observe how individuals change between susceptible, infectious, recovered, vaccinated, and deceased states.
 5. Experiment with different vaccination rates and vaccine effectiveness values.
 6. Use the playback controls to pause, resume, reset, or manually explore individual days.
-7. Enable recursive infection tracing to explore transmission chains.
+7. Enable infection tracing to explore transmission chains.
 8. Enable contact radius visualization to examine the spatial range of potential disease transmission.
 9. Examine the outbreak statistics, including breakthrough infections.
 10. Open the Algorithm Lab to learn how the underlying algorithms and disease model work.
@@ -282,11 +284,13 @@ Developing OutbreakLab helped me understand how programming concepts and algorit
 
 One important concept I explored was the relationship between sorting and searching. By using merge sort to organize individuals according to their coordinates, binary search could identify potential nearby contacts without immediately examining the entire population. This showed me how different algorithms can work together to solve a larger problem.
 
-I also applied recursive depth-first search to trace infection chains. This helped me recognize the similarities between exploring a maze and following disease transmission through a network of individuals. The same core algorithms can be applied in may different contexts.
+I also applied recursive depth-first search to trace infection chains. This helped me recognize the similarities between exploring a maze and following disease transmission through a network of individuals. The same core algorithms can be applied in many different contexts.
 
 Developing the graphical interface introduced me to session state and caching. These concepts allow the application to preserve simulation progress and avoid regenerating the population whenever a user interacts with a playback control.
 
 Throughout development, I also recognized that adding more features does not necessarily improve an application. Removing unnecessary statistics and user options helped simplify the interface while preserving the application's main educational purpose.
+
+I also learned the importance of avoiding duplicate code. Initially, experiment parameters were defined separately for default values, randomization, and slider generation. By consolidating these specifications into a single dictionary and using loops to generate the sliders, I made the application easier to maintain and modify.
 
 ## Opportunities
 
@@ -305,6 +309,8 @@ OutbreakLab uses a simplified disease transmission model. Individuals remain at 
 
 Vaccination reduces susceptibility to infection according to the selected vaccine effectiveness but does not directly reduce mortality or infectiousness after infection.
 
+Mortality is determined at the end of an individual's infectious period. All infectious individuals share the same infectious period and mortality probability.
+
 The model does not account for incubation periods, individual differences in susceptibility, population movement, waning immunity, or reinfection.
 
 The randomized experiment parameters are intended to generate varied educational scenarios rather than represent specific diseases.
@@ -313,7 +319,7 @@ Consequently, the simulation results should be interpreted as educational demons
 
 ## Wins
 
-I am particularly proud of combining my interests in health sciences and computer science to create an interactive educational application. I'm very passionate and involved in both of these fields and this project highlights my academic personna.
+I am particularly proud of combining my interests in health sciences and computer science to create an interactive educational application. I am passionate about both fields, and this project reflects my interdisciplinary academic interests.
 
 I am also proud of the interactive population visualization, which allows users to observe how an outbreak develops over time and how population density, vaccination rates, vaccine effectiveness, and mortality influence disease transmission.
 
@@ -323,14 +329,14 @@ This project strengthened my understanding of algorithm design, recursion, data 
 
 ## About the Developer
 
-Jayin Hindocha
+**Jayin Hindocha**
 
 CISC-121 | Queen's University
 
 ## Acknowledgements
 
-- Course materials on recursion, sorting, searching, and algorithm design.
+- CISC-121 course materials on recursion, sorting, searching, and algorithm design.
 - [Python Documentation](https://docs.python.org/3/)
 - [Streamlit Documentation](https://docs.streamlit.io/)
 - [Plotly Documentation](https://plotly.com/python/)
-- ChatGPT for assistance with project planning, code development (specifically DFS), and documentation.
+- OpenAI ChatGPT for assistance with project planning, code development, code simplification, and documentation.
