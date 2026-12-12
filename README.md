@@ -4,7 +4,7 @@
 
 ## 🎬 Demo Video
 
-https://github.com/user-attachments/assets/4f881508-7394-489a-a97c-c3a8b9aed8aa
+https://github.com/user-attachments/assets/ba069451-ae53-4713-b5c9-05fecc62a9e2
 
 ## Project Description
 
